@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sardorbek | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #0047ff;
+            --bg-color: #080808;
+            --card-bg: #121212;
+            --text-main: #ffffff;
+            --text-secondary: #ababab;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            padding: 30px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo { font-size: 28px; font-weight: 700; }
+        .logo span { color: var(--primary-color); }
+
+        /* Hero */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 0;
+            flex-wrap: wrap-reverse;
+        }
+
+        .hero-text { flex: 1; min-width: 300px; }
+        .hero-text p { color: var(--primary-color); font-weight: 600; letter-spacing: 1px; }
+        .hero-text h1 { font-size: 45px; margin: 10px 0; line-height: 1.2; }
+        .hero-text h1 span { color: var(--primary-color); }
+
+        .hero-img {
+            width: 250px;
+            height: 250px;
+            border-radius: 30px;
+            border: 3px solid var(--primary-color);
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(0, 71, 255, 0.3);
+        }
+
+        .hero-img img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* Projects Section */
+        .section-title {
+            font-size: 32px;
+            margin: 50px 0 30px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            width: 50%;
+            height: 4px;
+            background: var(--primary-color);
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+        }
+
+        .work-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .work-card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid #222;
+            transition: 0.4s ease;
+        }
+
+        .work-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-color);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+        }
+
+        .work-img-container {
+            width: 100%;
+            height: 200px;
+            background: #1a1a1a;
+            overflow: hidden;
+        }
+
+        .work-img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+
+        .work-card:hover .work-img-container img { transform: scale(1.1); }
+
+        .work-info { padding: 25px; }
+        .work-info h3 { font-size: 22px; margin-bottom: 10px; color: var(--primary-color); }
+        .work-info p { color: var(--text-secondary); font-size: 15px; margin-bottom: 20px; }
+
+        .project-link {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 600;
+            font-size: 14px;
+            border: 1px solid var(--primary-color);
+            padding: 8px 20px;
+            border-radius: 30px;
+            transition: 0.3s;
+        }
+
+        .project-link:hover { background: var(--primary-color); }
+
+        /* Contact Section */
+        .contact {
+            margin: 80px 0;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 25px;
+            text-align: center;
+        }
+
+        .contact h2 { margin-bottom: 20px; }
+        .contact-btns { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+
+        .btn {
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn-blue { background: var(--primary-color); color: white; }
+        .btn-outline { border: 1px solid var(--primary-color); color: white; }
+        .btn:hover { opacity: 0.8; transform: scale(1.05); }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            border-top: 1px solid #222;
+            color: #444;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .hero { text-align: center; justify-content: center; }
+            .hero-img { margin-bottom: 40px; }
+            .hero-text h1 { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="logo"><span>S</span>ardorbek.</div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <p>WEB DEVELOPER & PROGRAMMER</p>
+            <h1>Salom, men <span>Sardorbek</span> Qurbondurdiyev</h1>
+            <p>Men yangi texnologiyalar yaratish va murakkab muammolarga kreativ yechimlar topishni yoqtiraman.</p>
+            <div style="margin-top: 30px;">
+                <a href="https://t.me/+998200095682" class="btn btn-blue">Telegram</a>
+                <a href="mailto:qurbondurdiyevs45@gmail.com" class="btn btn-outline">Email</a>
+            </div>
+        </div>
+        <div class="hero-img">
+            <img src="./img/Screenshot 2026-04-03 172301.png" alt="Sardorbek">
+        </div>
+    </section>
+
+    <h2 class="section-title">Mening Loyihalarim</h2>
+    
+    <div class="work-grid">
+        
+        <div class="work-card">
+            <div class="work-img-container">
+                <img src="./3_loyiha.html" alt="Loyiha 1"> </div>
+            <div class="work-info">
+                <h3>Loyiha Nomi 1</h3>
+                <p>Bu yerga yangi loyihangiz haqida qisqacha ma'lumot yozing.</p>
+                <a href="#" class="project-link">Ko'rish</a> </div>
+        </div>
+
+        <div class="work-card">
+            <div class="work-img-container">
+                <img src="./4_loyiha.html" alt="Loyiha 2">
+            </div>
+            <div class="work-info">
+                <h3>Loyiha Nomi 2</h3>
+                <p>Ushbu loyiha yordamida foydalanuvchilar o'z ishlarini osonlashtiradi.</p>
+                <a href="#" class="project-link">Ko'rish</a>
+            </div>
+        </div>
+
+        <div class="work-card">
+            <div class="work-img-container">
+                <img src="C:\Users\User\Desktop\Vorislar darsi-Sardorbek\1_loyiham.html" alt="Loyiha 3">
+            </div>
+            <div class="work-info">
+                <h3>Loyiha Nomi 3</h3>
+                <p>Web-saytlar dizaynini va funksionalligini oshirishga qaratilgan.</p>
+                <a href="#" class="project-link">Ko'rish</a>
+            </div>
+        </div>
+
+        <div class="work-card">
+            <div class="work-img-container">
+                <img src="./pubg.html" alt="Loyiha 4">
+            </div>
+            <div class="work-info">
+                <h3>Loyiha Nomi 4</h3>
+                <p>Mobil ilovalar va cross-platforma texnologiyalari loyihasi.</p>
+                <a href="#" class="project-link">Ko'rish</a>
+            </div>
+        </div>
+
+        <div class="work-card">
+            <div class="work-img-container">
+                <img src="kalkulyator.html" alt="Loyiha 5">
+            </div>
+            <div class="work-info">
+                <h3>Loyiha Nomi 5</h3>
+                <p>Sun'iy intellekt va ma'lumotlar bilan ishlashga doir loyiha.</p>
+                <a href="#" class="project-link">Ko'rish</a>
+            </div>
+        </div>
+
+        <div class="work-card">
+            <div class="work-img-container">
+                <img src="salonn.html" alt="Loyiha 6">
+            </div>
+            <div class="work-info">
+                <h3>Loyiha Nomi 6</h3>
+                <p>Interaktiv interfeys va yuqori darajadagi foydalanuvchi tajribasi.</p>
+                <a href="#" class="project-link">Ko'rish</a>
+            </div>
+        </div>
+
+    </div>
+
+    <section class="contact">
+        <h2>Men bilan bog'lanish</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 30px;">
+            Sizda savollar yoki takliflar bormi? Bemalol bog'laning!
+        </p>
+        <div class="contact-btns">
+            <a href="tel:+998200095682" class="btn btn-blue">Tel: 20 009 56 82</a>
+            <a href="mailto:qurbondurdiyevs45@gmail.com" class="btn btn-outline">qurbondurdiyevs45@gmail.com</a>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Sardorbek Qurbondurdiyev. Portfolio dizayni GitHub uslubida.
+    </footer>
+</div>
+
+</body>
+</html>
